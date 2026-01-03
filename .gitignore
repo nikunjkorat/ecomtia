@@ -26,3 +26,4 @@ npm-debug.log
 yarn-error.log
 /.vagrant
 .phpunit.result.cache
+/*.nginx.conf
