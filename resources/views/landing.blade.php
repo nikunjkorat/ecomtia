@@ -2,9 +2,6 @@
 
 @section('content')
 
-{{-- HEADER / NAVBAR --}}
-@include('partials/header')
-
 {{-- HERO SECTION --}}
 <section class="hero text-center">
     <div class="container">
@@ -96,8 +93,5 @@
         <a href="/customer/login" class="btn btn-light btn-lg mt-3">Start Now</a>
     </div>
 </section>
-
-{{-- FOOTER --}}
-@include('partials/footer')
 
 @endsection

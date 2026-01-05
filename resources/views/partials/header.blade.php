@@ -15,7 +15,7 @@
                     <a class="btn btn-outline-light w-lg-auto" href="/customer/login">Customer</a>
                 </li>
                 <li class="nav-item mt-2 mt-lg-0 ms-lg-2">
-                    <a class="btn btn-primary w-lg-auto" href="/admin/login">Admin</a>
+                    <a class="btn btn-primary w-lg-auto" href="{{ route('admin.login') }}">Admin</a>
                 </li>
             </ul>
         </div>

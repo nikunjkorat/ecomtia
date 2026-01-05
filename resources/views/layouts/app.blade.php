@@ -11,6 +11,13 @@
     {{-- Bootstrap CSS --}}
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
 
+    <meta name="csrf-token" content="{{ csrf_token() }}">
+
+    @vite([
+        'resources/css/app.css',
+        'resources/js/app.js'
+    ])
+
     <style>
         body {
             scroll-behavior: smooth;
@@ -42,9 +49,16 @@
 </head>
 <body>
 
+    {{-- HEADER / NAVBAR --}}
+    @include('partials/header')
+
     @yield('content')
+
+    {{-- FOOTER --}}
+    @include('partials/footer')
 
     {{-- Bootstrap JS --}}
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
 </body>
 </html>
